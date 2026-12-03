@@ -50,9 +50,16 @@ backlogPJ/
     ├── sdf-account-specific-value/          # SDF移行で標準レコード参照が [ACCOUNT_SPECIFIC_VALUE] になる問題と回避策
     │   ├── sdf-account-specific-value.md          # Markdown版
     │   └── sdf-account-specific-value.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
-    └── sdf-workflow-fullwidth-parenthesis/  # ワークフローのパラメータ名に全角括弧があると「condition builder parameter is not specified」になる問題と対処
-        ├── sdf-workflow-fullwidth-parenthesis.md          # Markdown版
-        └── sdf-workflow-fullwidth-parenthesis.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    ├── sdf-workflow-fullwidth-parenthesis/  # ワークフローのパラメータ名に全角括弧があると「condition builder parameter is not specified」になる問題と対処
+    │   ├── sdf-workflow-fullwidth-parenthesis.md          # Markdown版
+    │   └── sdf-workflow-fullwidth-parenthesis.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    └── sdf-object-migration-general/        # SDF環境間移行の汎用AIスキルと解説（旧版は残し、v2で更新）
+        ├── sdf-object-migration-general.md                 # 解説記事（Markdown版）
+        ├── sdf-object-migration-general-v2-changes.md          # 旧版→v2の差分解説（Markdown版）
+        ├── sdf-object-migration-general-v2-changes.backlog.txt # 同上 Backlog記法版（Backlogにそのまま貼り付け可）
+        └── skills/
+            ├── sdf-object-migration-general.md     # AIスキル本体（旧版・2026-09時点）
+            └── sdf-object-migration-general.v2.md  # AIスキル本体（更新版・2026-12）
 ```
 
 ## scripts/ の実行方法
