@@ -53,13 +53,21 @@ backlogPJ/
     ├── sdf-workflow-fullwidth-parenthesis/  # ワークフローのパラメータ名に全角括弧があると「condition builder parameter is not specified」になる問題と対処
     │   ├── sdf-workflow-fullwidth-parenthesis.md          # Markdown版
     │   └── sdf-workflow-fullwidth-parenthesis.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
-    └── sdf-object-migration-general/        # SDF環境間移行の汎用AIスキルと解説（旧版は残し、v2で更新）
-        ├── sdf-object-migration-general.md                 # 解説記事（Markdown版）
-        ├── sdf-object-migration-general-v2-changes.md          # 旧版→v2の差分解説（Markdown版）
-        ├── sdf-object-migration-general-v2-changes.backlog.txt # 同上 Backlog記法版（Backlogにそのまま貼り付け可）
-        └── skills/
-            ├── sdf-object-migration-general.md     # AIスキル本体（旧版・2026-09時点）
-            └── sdf-object-migration-general.v2.md  # AIスキル本体（更新版・2026-12）
+    ├── sdf-object-migration-general/        # SDF環境間移行の汎用AIスキルと解説（旧版は残し、v2で更新）
+    │   ├── sdf-object-migration-general.md                 # 解説記事（Markdown版）
+    │   ├── sdf-object-migration-general-v2-changes.md          # 旧版→v2の差分解説（Markdown版）
+    │   ├── sdf-object-migration-general-v2-changes.backlog.txt # 同上 Backlog記法版（Backlogにそのまま貼り付け可）
+    │   └── skills/
+    │       ├── sdf-object-migration-general.md     # AIスキル本体（旧版・2026-09時点）
+    │       └── sdf-object-migration-general.v2.md  # AIスキル本体（更新版・2026-12）
+    ├── sdf-japanese-path/                   # 【未公開】Windowsで日本語パスだと object:import / file:import が失敗する問題（ミラープロジェクト・Javaラッパー）
+    │   ├── sdf-japanese-path.md             # Markdown版
+    │   ├── sdf-japanese-path.backlog.txt    # Backlog記法版（Backlogにそのまま貼り付け可）
+    │   └── scripts/
+    │       └── SdfArgsFileWrapper.java      # UTF-8引数ファイル経由でSDKを呼ぶラッパー
+    └── sdf-includeinstances-date-offset/    # 【未公開】--includeinstances でエクスポートした日付が1日早くなる問題と対処
+        ├── sdf-includeinstances-date-offset.md          # Markdown版
+        └── sdf-includeinstances-date-offset.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
 ```
 
 ## scripts/ の実行方法
