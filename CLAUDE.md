@@ -44,6 +44,9 @@ backlogPJ/
     │       └── customform-migration-for-csv.md  # AIスキル：移行用フォーム作成手順
     ├── role-customrecord-entry-permission/  # 保存検索に必要なロール権限とカスタムレコードのアクセス・タイプ設定
     │   └── role-customrecord-entry-permission.md
+    ├── sdf-instance-1000-limit/             # SDFでカスタムレコードのデータ(instance)を移行できるのは1デプロイ1,000件まで・分割デプロイ
+    │   ├── sdf-instance-1000-limit.md          # Markdown版
+    │   └── sdf-instance-1000-limit.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
     └── sdf-account-specific-value/          # SDF移行で標準レコード参照が [ACCOUNT_SPECIFIC_VALUE] になる問題と回避策
         ├── sdf-account-specific-value.md          # Markdown版
         └── sdf-account-specific-value.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
