@@ -47,9 +47,12 @@ backlogPJ/
     ├── sdf-instance-1000-limit/             # SDFでカスタムレコードのデータ(instance)を移行できるのは1デプロイ1,000件まで・分割デプロイ
     │   ├── sdf-instance-1000-limit.md          # Markdown版
     │   └── sdf-instance-1000-limit.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
-    └── sdf-account-specific-value/          # SDF移行で標準レコード参照が [ACCOUNT_SPECIFIC_VALUE] になる問題と回避策
-        ├── sdf-account-specific-value.md          # Markdown版
-        └── sdf-account-specific-value.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    ├── sdf-account-specific-value/          # SDF移行で標準レコード参照が [ACCOUNT_SPECIFIC_VALUE] になる問題と回避策
+    │   ├── sdf-account-specific-value.md          # Markdown版
+    │   └── sdf-account-specific-value.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    └── sdf-workflow-fullwidth-parenthesis/  # ワークフローのパラメータ名に全角括弧があると「condition builder parameter is not specified」になる問題と対処
+        ├── sdf-workflow-fullwidth-parenthesis.md          # Markdown版
+        └── sdf-workflow-fullwidth-parenthesis.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
 ```
 
 ## scripts/ の実行方法
