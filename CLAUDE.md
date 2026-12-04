@@ -65,9 +65,13 @@ backlogPJ/
     │   ├── sdf-japanese-path.backlog.txt    # Backlog記法版（Backlogにそのまま貼り付け可）
     │   └── scripts/
     │       └── SdfArgsFileWrapper.java      # UTF-8引数ファイル経由でSDKを呼ぶラッパー
-    └── sdf-includeinstances-date-offset/    # 【未公開】--includeinstances でエクスポートした日付が1日早くなる問題と対処
-        ├── sdf-includeinstances-date-offset.md          # Markdown版
-        └── sdf-includeinstances-date-offset.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    ├── sdf-includeinstances-date-offset/    # 【未公開】--includeinstances でエクスポートした日付が1日早くなる問題と対処
+    │   ├── sdf-includeinstances-date-offset.md          # Markdown版
+    │   └── sdf-includeinstances-date-offset.backlog.txt # Backlog記法版（Backlogにそのまま貼り付け可）
+    └── ns-csv-lib/                          # NetSuite向けCSVライブラリ ns_csv.js（作成・読込・保存・フォルダ検索）の紹介記事と一式
+        ├── ns-csv-lib.md                    # Markdown版
+        ├── ns-csv-lib.backlog.txt           # Backlog記法版（Backlogにそのまま貼り付け可）
+        └── scripts/                         # ライブラリ本体（src/ns_csv.js）・テスト・実機確認用スクリプト・README
 ```
 
 ## scripts/ の実行方法
